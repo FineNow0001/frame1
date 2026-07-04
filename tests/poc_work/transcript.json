@@ -1,0 +1,217 @@
+{
+  "language": "en",
+  "words": [
+    {
+      "word": "Welcome",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "word": "back",
+      "start": 0.42,
+      "end": 0.7
+    },
+    {
+      "word": "to",
+      "start": 0.7,
+      "end": 0.94
+    },
+    {
+      "word": "the",
+      "start": 0.94,
+      "end": 1.08
+    },
+    {
+      "word": "channel,",
+      "start": 1.08,
+      "end": 1.5
+    },
+    {
+      "word": "today",
+      "start": 1.82,
+      "end": 2.04
+    },
+    {
+      "word": "we",
+      "start": 2.04,
+      "end": 2.28
+    },
+    {
+      "word": "are",
+      "start": 2.28,
+      "end": 2.4
+    },
+    {
+      "word": "talking",
+      "start": 2.4,
+      "end": 2.78
+    },
+    {
+      "word": "about",
+      "start": 2.78,
+      "end": 3.16
+    },
+    {
+      "word": "artificial",
+      "start": 3.16,
+      "end": 3.68
+    },
+    {
+      "word": "intelligence.",
+      "start": 3.68,
+      "end": 4.8
+    },
+    {
+      "word": "AI",
+      "start": 7.8,
+      "end": 8.56
+    },
+    {
+      "word": "video",
+      "start": 8.56,
+      "end": 9.04
+    },
+    {
+      "word": "editing",
+      "start": 9.04,
+      "end": 9.52
+    },
+    {
+      "word": "saves",
+      "start": 9.52,
+      "end": 9.92
+    },
+    {
+      "word": "creators",
+      "start": 9.92,
+      "end": 10.58
+    },
+    {
+      "word": "hours",
+      "start": 10.58,
+      "end": 10.98
+    },
+    {
+      "word": "of",
+      "start": 10.98,
+      "end": 11.3
+    },
+    {
+      "word": "tedious",
+      "start": 11.3,
+      "end": 11.66
+    },
+    {
+      "word": "manual",
+      "start": 11.66,
+      "end": 12.18
+    },
+    {
+      "word": "work",
+      "start": 12.18,
+      "end": 12.68
+    },
+    {
+      "word": "every",
+      "start": 12.68,
+      "end": 12.98
+    },
+    {
+      "word": "single",
+      "start": 12.98,
+      "end": 13.34
+    },
+    {
+      "word": "week.",
+      "start": 13.34,
+      "end": 13.82
+    },
+    {
+      "word": "Let's",
+      "start": 17.9,
+      "end": 18.66
+    },
+    {
+      "word": "dive",
+      "start": 18.66,
+      "end": 18.82
+    },
+    {
+      "word": "into",
+      "start": 18.82,
+      "end": 19.16
+    },
+    {
+      "word": "the",
+      "start": 19.16,
+      "end": 19.34
+    },
+    {
+      "word": "demo",
+      "start": 19.34,
+      "end": 19.7
+    },
+    {
+      "word": "and",
+      "start": 19.7,
+      "end": 19.96
+    },
+    {
+      "word": "see",
+      "start": 19.96,
+      "end": 20.18
+    },
+    {
+      "word": "the",
+      "start": 20.18,
+      "end": 20.38
+    },
+    {
+      "word": "silence",
+      "start": 20.38,
+      "end": 20.76
+    },
+    {
+      "word": "agent",
+      "start": 20.76,
+      "end": 21.22
+    },
+    {
+      "word": "in",
+      "start": 21.22,
+      "end": 21.4
+    },
+    {
+      "word": "action",
+      "start": 21.4,
+      "end": 21.78
+    },
+    {
+      "word": "right",
+      "start": 21.78,
+      "end": 22.04
+    },
+    {
+      "word": "now.",
+      "start": 22.04,
+      "end": 22.36
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.8,
+      "text": " Welcome back to the channel, today we are talking about artificial intelligence."
+    },
+    {
+      "start": 7.800000000000001,
+      "end": 13.82,
+      "text": " AI video editing saves creators hours of tedious manual work every single week."
+    },
+    {
+      "start": 17.9,
+      "end": 22.36,
+      "text": " Let's dive into the demo and see the silence agent in action right now."
+    }
+  ]
+}

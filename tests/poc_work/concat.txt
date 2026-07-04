@@ -1,0 +1,5 @@
+file '/app/tests/poc_work/speech_0.wav'
+file '/app/tests/poc_work/sil_a.wav'
+file '/app/tests/poc_work/speech_1.wav'
+file '/app/tests/poc_work/sil_b.wav'
+file '/app/tests/poc_work/speech_2.wav'

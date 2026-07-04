@@ -1,0 +1,67 @@
+{
+  "step1": {
+    "video": "/app/tests/poc_work/test_video.mp4",
+    "duration": 23.36
+  },
+  "step2": {
+    "num_words": 39,
+    "first_words": [
+      "Welcome",
+      "back",
+      "to",
+      "the",
+      "channel,"
+    ]
+  },
+  "step3": {
+    "intervals": [
+      {
+        "start": 4.888,
+        "end": 8.368,
+        "duration": 3.48
+      },
+      {
+        "start": 13.832,
+        "end": 18.322,
+        "duration": 4.49
+      },
+      {
+        "start": 22.478,
+        "end": 23.336,
+        "duration": 0.858
+      }
+    ]
+  },
+  "step4": {
+    "intervals": [
+      {
+        "id": 0,
+        "label": "remove",
+        "confidence": 0.98,
+        "reason": "Silence duration is 3.48s, longer than 1.5s in talking-head footage, indicating dead air or awkward gap."
+      },
+      {
+        "id": 1,
+        "label": "remove",
+        "confidence": 0.98,
+        "reason": "Silence duration is 4.49s, longer than 1.5s in talking-head footage, indicating dead air or awkward gap."
+      },
+      {
+        "id": 2,
+        "label": "keep",
+        "confidence": 0.9,
+        "reason": "Silence duration is 0.858s, less than 1s, representing a natural pause or end of thought."
+      }
+    ]
+  },
+  "step5": {
+    "blocks": 9
+  },
+  "step6": {
+    "original": 23.36,
+    "rough_cut": 15.976,
+    "removed_seconds": 7.38,
+    "vertical": "1080x1920",
+    "mp3_bytes": 256774
+  }
+}

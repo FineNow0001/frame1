@@ -1,0 +1,38 @@
+[
+  {
+    "content": "Phase 1: Check environment (FFmpeg, Python deps) & install faster-whisper, gTTS, emergentintegrations",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 1: Get Emergent LLM integration playbook + key",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 1: Create single test_core.py (synthetic video, whisper, silencedetect, LLM classify, exports)",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 1: Run POC, fix until 100% pass",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2: Get design guidelines from design_agent",
+    "status": "in_progress"
+  },
+  {
+    "content": "Phase 2: Build backend (projects, upload, jobs, agents, exports, chat)",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: Build frontend (IDE layout, player, timeline, transcript, agent panels, chat, Cmd+K)",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: All user stories covered in development",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: End to End Testing using Testing Agent + fix all bugs",
+    "status": "pending"
+  }
+]
