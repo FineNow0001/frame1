@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:02,319
+Welcome back to the channel. Today
+
+2
+00:00:02,319 --> 00:00:04,179
+we are diving into AI -powered
+
+3
+00:00:04,179 --> 00:00:08,699
+video editing. Frame
+
+4
+00:00:08,699 --> 00:00:11,800
+automatically removes silences, picks your best
+
+5
+00:00:11,800 --> 00:00:14,039
+takes, and writes captions for you.
+
+6
+00:00:17,679 --> 00:00:19,820
+Let me try that intro again.
+
+7
+00:00:21,079 --> 00:00:23,739
+Welcome back to the channel. Today
+
+8
+00:00:23,739 --> 00:00:25,440
+we explore the world of AI
+
+9
+00:00:25,440 --> 00:00:30,480
+-powered video editing. If
+
+10
+00:00:30,480 --> 00:00:32,939
+you enjoy this video, subscribe for
+
+11
+00:00:32,939 --> 00:00:35,179
+more creator workflow deep dives.
